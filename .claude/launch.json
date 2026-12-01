@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "uiua-pad",
+      "runtimeExecutable": "cargo",
+      "runtimeArgs": ["run", "--release", "--manifest-path", "../sandbox/pad/Cargo.toml"],
+      "port": 8737
+    }
+  ]
+}

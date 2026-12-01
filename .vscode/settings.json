@@ -1,0 +1,9 @@
+{
+  // Uiua: formatting on save turns typed names (e.g. "reverse") into glyphs (⇌).
+  "[uiua]": {
+    "editor.formatOnSave": true,
+    "editor.fontFamily": "Uiua386, Menlo, monospace",
+    // Signature hints show only while Ctrl+Option (macOS) is held.
+    "editor.inlayHints.enabled": "offUnlessPressed"
+  }
+}
