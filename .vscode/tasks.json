@@ -1,0 +1,16 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      // Re-runs the open .ua file on every save. Cmd+Shift+B to start.
+      "label": "uiua watch",
+      "type": "shell",
+      "command": "uiua watch ${relativeFile}",
+      "options": { "cwd": "${workspaceFolder}" },
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true },
+      "group": { "kind": "build", "isDefault": true }
+    }
+  ]
+}
